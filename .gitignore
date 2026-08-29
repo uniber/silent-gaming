@@ -1,0 +1,16 @@
+# === Python ===
+__pycache__/
+*.py[cod]
+*.egg-info/
+venv/
+.venv/
+
+# === IDE / editor ===
+.idea/
+.vscode/
+
+# === Claude Code local settings ===
+.claude/
+
+# === Generated cache and personal calibration data ===
+data/
